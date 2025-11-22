@@ -1,0 +1,37 @@
+{
+  "354": {
+    "name": "Assault to outrage modesty",
+    "keywords": ["grop", "molest", "touched", "harass", "inappropriate"],
+    "conditions": {"victim_gender": "Female", "victim_age_min": 13}
+  },
+  "509": {
+    "name": "Insult to modesty",
+    "keywords": ["sexual remark", "obscene", "insult", "lewd"],
+    "conditions": {"victim_gender": "Female"}
+  },
+  "323": {
+    "name": "Voluntarily causing hurt",
+    "keywords": ["slap", "hit", "punched", "beat"],
+    "conditions": {}
+  },
+  "379": {
+    "name": "Theft",
+    "keywords": ["stole", "stolen", "snatched", "robbed"],
+    "conditions": {}
+  },
+  "376": {
+    "name": "Rape",
+    "keywords": ["raped", "forced sex", "forced to have sex"],
+    "conditions": {"victim_age_min": 13}
+  },
+  "420": {
+    "name": "Cheating/Fraud",
+    "keywords": ["cheat", "scam", "fraud", "bank otp"],
+    "conditions": {}
+  },
+  "498A": {
+    "name": "Dowry/Cruelty",
+    "keywords": ["dowry", "demanded money", "torture"],
+    "conditions": {"victim_gender": "Female"}
+  }
+}
